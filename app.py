@@ -9,4 +9,5 @@ st.set_page_config(
 html_file = Path("index.html").read_text(encoding="utf-8")
 
 
-st.components.v1.html(html_file, height=990, scrolling=True)
+st.components.v1.html(html_file, height=900, scrolling=True)
+
